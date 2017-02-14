@@ -7,7 +7,7 @@ ___
 You'll either need to download the precompiled binaries of ansvif (available for Linux and Windows), or compile from source.  
 You can get the source code directly from github by doing a git clone, or download one of the releases. Note that the releases are usually a little behind the source code in development as a release is only compiled once significant changes have been made.
 To get help with compiling from source visit [here](https://github.com/oxagast/ansvif/wiki/Compiling).  
-To get started blackbox fuzzing with ansvif, you can take a look at the [README](https://github.com/oxagast/ansvif/blob/master/README.md).
+To get started blackbox fuzzing with ansvif, you can take a look at the [Basic Blackbox Fuzzing page](https://github.com/oxagast/ansvif/wiki/Basic-Blackbox-Fuzzing).
 ___
 ## Using ansvif in a more advanced fassion to blackbox fuzz test
 Visit the ansvif [homepage](http://oxagast.github.io/ansvif/) for now.  
