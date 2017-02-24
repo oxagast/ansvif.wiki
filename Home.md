@@ -9,7 +9,7 @@ You can get the source code directly from github by doing a git clone, or downlo
 To get help with compiling from source visit [here](https://github.com/oxagast/ansvif/wiki/Compiling).  
 To get started blackbox fuzzing with ansvif, you can take a look at the [Basic Blackbox Fuzzing page](https://github.com/oxagast/ansvif/wiki/Basic-Blackbox-Fuzzing).
 ___
-## Using ansvif in a more advanced fassion to blackbox fuzz test
+## Using ansvif in a more advanced fashion to blackbox fuzz test
 Visit the ansvif [homepage](http://oxagast.github.io/ansvif/) for now.  
 ___
 ## Developers
