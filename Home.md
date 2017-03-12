@@ -10,7 +10,7 @@ To get help with compiling from source visit [here](https://github.com/oxagast/a
 To get started blackbox fuzzing with ansvif, you can take a look at the [Basic Blackbox Fuzzing page](https://github.com/oxagast/ansvif/wiki/Basic-Blackbox-Fuzzing).
 ___
 ## Using ansvif in a more advanced fashion to blackbox fuzz test
-Visit the ansvif [homepage](http://oxagast.github.io/ansvif/) for now.  
+Visit the [advanced section](https://github.com/oxagast/ansvif/wiki/Advanced-Fuzzing-Techniques) of the wiki! 
 ___
 ## Developers
 Marshall Whittaker / oxagast  
