@@ -1,7 +1,10 @@
 # Advanced techniques
 
+## This is a tutorial on more advanced fuzzing with ansvif, in which we will fuzz a real application
+This page is a work in progress (more fuzzing examples will be added later, and things will be changed upon addition of new features.
+
 ## Prerequisites
-If you have not used a fuzzer before, or have not read the basic into to fuzzing, please refer to it before starting with this page.  _It may actually save you some time_.
+If you have not used a fuzzer before, or have not read the [basic into to fuzzing](https://github.com/oxagast/ansvif/wiki/Basic-Blackbox-Fuzzing), please refer to it before starting with this page.  _It may actually save you some time_.
 
 ## A more realistic example of blackbox fuzzing with ansvif
 
