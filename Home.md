@@ -14,5 +14,5 @@ Visit the [advanced section](https://github.com/oxagast/ansvif/wiki/Advanced-Fuz
 ___
 ## Developers
 Marshall Whittaker / oxagast  
-I've had help from a few different people on StackOverflow, IRC, and gotten some ideas from various other people around the net.
+I've had help from a few different people on StackOverflow, IRC, and gotten some ideas from various other people around the net.  
 Special acknowledgments go out to dll999 from HackForums for syscall fuzzing ideas; moo from #2600 on 2600net for Wiki input/review.
