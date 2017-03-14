@@ -15,3 +15,4 @@ ___
 ## Developers
 Marshall Whittaker / oxagast  
 I've had help from a few different people on StackOverflow, IRC, and gotten some ideas from various other people around the net.
+Special acknowledgments go out to dll999 from HackForums for syscall fuzzing ideas; moo from #2600 on 2600net for Wiki input/review.
