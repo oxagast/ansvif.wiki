@@ -3,6 +3,8 @@
 ___
 Welcome to the ansvif Wiki, a road map to the compilation of, and fuzzing with ansvif!
 ___
+Please join us in ##ansvif on Freenode (IRC)!
+___
 ## Getting started
 You'll either need to download the precompiled binaries of ansvif (available for Linux and Windows), or compile from source.  
 You can get the source code directly from github by doing a git clone, or download one of the releases. Note that the releases are usually a little behind the source code in development as a release is only compiled once significant changes have been made.
