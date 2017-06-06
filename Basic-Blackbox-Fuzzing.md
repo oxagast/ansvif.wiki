@@ -42,7 +42,12 @@ Ansvif originally went under two different names in it's very early stages of de
   `-h Shows the help page.`  
 # A basic fuzz with ansvif to get you started
 ## Let's start with the most basic fuzz.
-We'll only be using the required command line options, and we can use the ./faulty program that is in ansvif's source tree for an example.  
+We'll only be using the required command line options, and we can use the ./faulty program that is in ansvif's source tree for an example. 
+You probably want core dumps on for doing debugging after the crash, so let's do:
+`ulimit -c unlimited`
+
+Then we can do:
+ 
 `./ansvif -t examples/space.txt -c ./faulty -b 32`  
 This means blackbox fuzz the program ./faulty (specified with the -c option), with the template being a file with a space on one line (specified with the -t option and the file path), and a static buffer size of 32 (specified with -b).  
 You should get some output that may look like variations of:
