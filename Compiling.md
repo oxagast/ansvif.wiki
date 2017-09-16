@@ -1,3 +1,14 @@
+# Note
+## If you don't want to compile:
+Just download a .deb or .rpm from the release stages and install.
+```
+dpkg -i ./ansvif_version.deb
+```
+or:
+```
+dnf install ./ansvif_version.rpm
+```
+
 # Compiling ansvif
 ___
 ## To compile ansvif you will need:  
