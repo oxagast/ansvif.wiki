@@ -23,4 +23,4 @@ There are probably _many_ bugs in ansvif's frontend right now, and it is incompl
 Note that when changing the variables on the far right, you have to press enter while in the box to apply the change.
 
 When finished compiling, once you run it, you should have an interface that looks something like this:
-![ansvif frontend](http://i.imgur.com/zpwZzOI.png)
+![ansvif frontend](https://i.imgur.com/lkTsXSO.png)
